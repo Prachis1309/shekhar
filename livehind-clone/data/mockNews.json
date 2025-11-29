@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "slug": "big-feature-story-title",
+    "title": "FEATURE STORY: Major Boost in Country's Economy, Setting New Records",
+    "summary": "According to recently released figures, the Indian economy recorded a 7% growth in the last quarter.",
+    "image": "/images/feat-story.jpg",
+    "category": "Economy",
+    "timestamp": "2 hours ago",
+    "content": "<p>A spokesperson for the Ministry of Finance stated that this growth was primarily due to strong performance in the manufacturing and service sectors...</p>"
+  },
+  {
+    "id": 2,
+    "slug": "local-news-update-delhi",
+    "title": "New Government Guidelines Issued on Rising Pollution in Delhi",
+    "summary": "After the Air Quality Index reached dangerous levels, the government implemented emergency measures.",
+    "image": "/images/local-news.jpg",
+    "category": "National",
+    "timestamp": "1 hour ago",
+    "content": "<p>These measures include a temporary ban on construction work and the consideration of reintroducing the odd-even scheme.</p>"
+  },
+  {
+    "id": 3,
+    "slug": "sports-update-cricket",
+    "title": "Cricket: India Defeats Australia 3-0 in ODI Series",
+    "summary": "Powered by a tremendous performance, the Indian team secured their third consecutive victory.",
+    "image": "/images/sports.jpg",
+    "category": "Sports",
+    "timestamp": "45 minutes ago",
+    "content": "<p>Captain Rohit Sharma attributed the victory to the collective effort of the team.</p>"
+  }
+]
